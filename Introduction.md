@@ -1,0 +1,3 @@
+### App01 Distance Converter
+
+This program is a simple unit converter that allows the user to convert a distance measurement from one unit to another. The program prompts the user to select the unit to convert from (miles, feet, or metres), select the unit to convert to, and enter the distance to be converted. The program then performs the necessary calculations to convert the distance and outputs the result in the chosen unit. If the user enters an invalid input (such as a negative distance or an invalid unit choice), the program outputs an error message and exits. This program can be used as a helpful tool for anyone who needs to convert distances between different units quickly and easily.
